@@ -9,5 +9,8 @@ se usó el algoritmo de shuting-yard
 
 Estuve practicando el nuevo algoritmo de shuting-yard que convierte mi expresión regular a una expresión regular pero se la forma Postfija, en base a eso, estoy implementandolo con un Autómata de Thompson para posterior a eso pasarlo a código js.
 
-***Día 5-?***
+***Día 5-7***
 Estoy retocando unas cuantas ideas para el metodo que estoy haciendo de las expresiones regulares para asi no depender del propio que tiene JavaScript, y ya con ayuda de los AFND, AFD e incluso el Automata de thompson, usare el ejemplo (a|bc)*d para dar introduccion a este.
+
+***Dia 8***
+pasare al codigo en js del evaluador de expresiones
