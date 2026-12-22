@@ -16,8 +16,6 @@ Tabla_transiciones = {
 inicio = "q6";
 fin = "q9";
 
-
-
 function mover(estados, simbolo){
     let destinos = new Set();
     estados.forEach(estado => {
@@ -27,7 +25,27 @@ function mover(estados, simbolo){
             });
         }
     });
-
     return destinos;
 }
 
+function cerraduraEpsilon(estados){
+    let pila, conjunto, actual;
+    pila = [];
+    conjunto = new Set();
+    estados.forEach(estado =>{
+        pila.push(estado);
+        conjunto.add(estado);
+    });
+    while(pila.length){
+        actual = pila.pop();
+        if(Tabla_transiciones[actual] && Tabla_transiciones[actual]["ε"]){
+            Tabla_transiciones[actual]["ε"].forEach(destino => {
+                if(!conjunto.has(destino)){
+                    conjunto.add(destino);
+                    pila.push(destino);
+                }
+            });
+        }
+    }
+    return conjunto;
+}
