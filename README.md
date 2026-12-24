@@ -14,3 +14,6 @@ Estoy retocando unas cuantas ideas para el metodo que estoy haciendo de las expr
 
 ***Dia 8***
 pasare al codigo en js del evaluador de expresiones
+
+***Día 9-10***
+Terminé mi motor para evaluar autómatas finitos no deterministas 
