@@ -17,3 +17,6 @@ pasare al codigo en js del evaluador de expresiones
 
 ***Día 9-10***
 Terminé mi motor para evaluar autómatas finitos no deterministas 
+
+***Día 11 (Noche buena)***
+decidí darme un respiro para festejar en familia.
