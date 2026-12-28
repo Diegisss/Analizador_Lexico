@@ -20,3 +20,6 @@ Terminé mi motor para evaluar autómatas finitos no deterministas
 
 ***Día 11 (Noche buena)***
 decidí darme un respiro para festejar en familia.
+
+***Día 12-?***
+trabajando con el motorafnd y thompson
