@@ -22,4 +22,4 @@ Terminé mi motor para evaluar autómatas finitos no deterministas
 decidí darme un respiro para festejar en familia.
 
 ***Día 12-?***
-trabajando con el motorafnd y thompson para concluir todo y terminar la primera parte
+trabajando con el motorafnd y thompson para concluir todo y terminar la primera parte, conclui la primera parte pero aún sigo trabajando con la segunda, el día de mañana subiré los cambios.
