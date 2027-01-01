@@ -59,3 +59,5 @@ function estrella(a){
     agregarTransicion(a.fin, fin, "ε");
     return {inicio, fin};
 }
+
+export { tabla, simbolo, concatenar, union, estrella };
