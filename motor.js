@@ -1,21 +1,3 @@
-/*let Tabla_transiciones, inicio, fin;
-
-Tabla_transiciones = {
-    q0: {a: ["q1"]},
-    q1: {"ε": ["q7"]},
-    q2: {b: ["q3"]},
-    q3: {"ε": ["q4"]},
-    q4: {c: ["q5"]},
-    q5: {"ε": ["q7"]},
-    q6: {"ε": ["q0", "q2", "q8"]},
-    q7: {"ε": ["q6", "q8"]},
-    q8: {d: ["q9"]},
-    q9: {}
-};
-
-inicio = "q6";
-fin = "q9";*/
-
 function mover(Tabla_transiciones, estados, simbolo){
     let destinos = new Set();
     estados.forEach(estado => {
@@ -59,26 +41,4 @@ function evaluar(Tabla_transiciones, inicio, fin, cadena){
     return actuales.has(fin);
 }
 
-let tabla = {
-    q0: {a: ["q1"]},
-    q1: {"ε": ["q7"]},
-    q2: {b: ["q3"]},
-    q3: {"ε": ["q4"]},
-    q4: {c: ["q5"]},
-    q5: {"ε": ["q7"]},
-    q6: {"ε": ["q0", "q2", "q8"]},
-    q7: {"ε": ["q6", "q8"]},
-    q8: {d: ["q9"]},
-    q9: {}
-};
-inicio = "q6";
-fin = "q9";
-
-let tabla2 = {
-    q0: { a: ["q0"], "ε": ["q1"] },
-    q1: { b: ["q1"] }
-};
-let inicio2 = "q0";
-let fin2 = "q1";
-
-console.log(evaluar(tabla2, inicio2, fin2, ""))
+export { mover, cerraduraEpsilon, evaluar };
