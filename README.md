@@ -21,5 +21,8 @@ Terminé mi motor para evaluar autómatas finitos no deterministas
 ***Día 11 (Noche buena)***
 decidí darme un respiro para festejar en familia.
 
-***Día 12-?***
+***Día 12-17***
 trabajando con el motorafnd y thompson para concluir todo y terminar la primera parte, conclui la primera parte pero aún sigo trabajando con la segunda, el día de mañana subiré los cambios.
+
+***Día 18***
+subi los cambios de el codigo del motor del automata y el automata (utilizo thompson), he concluido con la primera y segunda fase, estoy trabajando con la tercera
