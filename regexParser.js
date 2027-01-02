@@ -15,3 +15,21 @@ function concatenacionExplicita(texto){
     }
     return resultado;
 }
+
+/*voy a utilizar el algoritmo de Shunting-yard para convertir la nueva cadena a notacion postfija*/
+function postfija(resultado){
+    let pila, precedencia, salida, actual;
+    precedencia = { "*":3, ".":2, "|":1 };
+    pila = [];
+    salida = "";
+
+    for(let letra of resultado){
+        actual = letra;
+        if(actual !== "(" && actual !== ")" && precedencia[actual] === undefined) {
+            salida += actual;
+        }else{
+            pila.push(actual);
+        }
+        
+    }
+}
